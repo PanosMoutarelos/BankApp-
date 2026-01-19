@@ -26,4 +26,4 @@ A simple C# console-based banking application that simulates basic ATM functiona
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/PanosMoutarelos/BankApp-.git
